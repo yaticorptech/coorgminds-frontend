@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+
+<script>window.__resources=Object.assign({"work1":"/coorg-assets/work1.jpg","work2":"/coorg-assets/work2.jpg","work3":"/coorg-assets/work3.jpg","work4":"/coorg-assets/work4.jpg","teamRoshini":"/coorg-assets/teamRoshini.png","teamShourya":"/coorg-assets/teamShourya.png","teamInayah":"/coorg-assets/teamInayah.png","teamDhanush":"/coorg-assets/teamDhanush.png"}, window.__resources||{});</script>
+<script src="/coorg-assets/asset5.js"></script>
+<style id="mobile-responsive-fix">
+/* Mobile responsiveness fix: handle widths below the existing 860/920 breakpoints */
+html,body{max-width:100%;overflow-x:hidden}
+*{min-width:0}
+@media(max-width:760px){
+  /* Robust: collapse EVERY inline-styled grid to a single column on phones.
+     Spacing-independent (unlike value-specific [style*="..."] matches). */
+  [style*="grid-template-columns"]{grid-template-columns:1fr!important}
+  /* Cards that span multiple columns must not force extra width once collapsed */
+  [style*="grid-column"]{grid-column:auto!important}
+  /* Any fixed min-width would re-introduce horizontal overflow */
+  [style*="min-width:280px"],[style*="min-width:250px"],[style*="min-width:220px"]{min-width:0!important}
+}
+@media(max-width:420px){
+  [style*="padding:120px"]{padding-left:16px!important;padding-right:16px!important}
+}
+</style>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/coorg-assets/asset6.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/coorg-assets/asset7.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/coorg-assets/asset8.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/coorg-assets/asset9.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/coorg-assets/asset10.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/coorg-assets/asset11.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/coorg-assets/asset6.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/coorg-assets/asset7.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/coorg-assets/asset8.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/coorg-assets/asset9.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/coorg-assets/asset10.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/coorg-assets/asset11.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/coorg-assets/asset6.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/coorg-assets/asset7.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/coorg-assets/asset8.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/coorg-assets/asset9.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/coorg-assets/asset10.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/coorg-assets/asset11.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/coorg-assets/asset12.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/coorg-assets/asset13.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/coorg-assets/asset12.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/coorg-assets/asset13.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/coorg-assets/asset12.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/coorg-assets/asset13.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/coorg-assets/asset12.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/coorg-assets/asset13.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/coorg-assets/asset14.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/coorg-assets/asset15.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/coorg-assets/asset16.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/coorg-assets/asset14.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/coorg-assets/asset15.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/coorg-assets/asset16.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/coorg-assets/asset14.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/coorg-assets/asset15.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/coorg-assets/asset16.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/coorg-assets/asset14.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/coorg-assets/asset15.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/coorg-assets/asset16.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<script src="/coorg-assets/asset3.js"></script>
+<script src="/coorg-assets/asset4.js"></script>
+<title>Coorg Minds — Transform your business with AI</title>
+<meta name="description" content="Coorg Minds is an AI-powered creative &amp; technology studio. Posters, reels, ads, websites, AI songs and decks — delivered the same day whenever possible.">
+<meta property="og:title" content="Coorg Minds — Transform your business with AI">
+<meta property="og:description" content="AI-powered creative &amp; technology studio. Same-day delivery whenever possible.">
+<meta property="og:type" content="website">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#04060c;color:#e7f0fb;font-family:'Sora',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:rgba(56,189,248,.35)}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#04060c}::-webkit-scrollbar-thumb{background:rgba(56,189,248,.3);border-radius:6px}
+@keyframes gridmove{from{background-position:0 0}to{background-position:0 64px}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes spinslow{to{transform:rotate(360deg)}}
+@keyframes spinrev{to{transform:rotate(-360deg)}}
+@keyframes pulseglow{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.04)}}
+@keyframes gradslide{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+@keyframes scanline{0%{transform:translateY(-100%)}100%{transform:translateY(100%)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+input,textarea,button,select{font-family:inherit}
+a{text-decoration:none;color:inherit}
+input::placeholder,textarea::placeholder{color:rgba(231,240,251,.35)}
+input:focus,textarea:focus{border-color:rgba(56,189,248,.55)!important;box-shadow:0 0 0 3px rgba(56,189,248,.12)}
+a:focus-visible,button:focus-visible{outline:2px solid #38bdf8;outline-offset:2px}
+@media(max-width:920px){
+  [data-calc-grid]{grid-template-columns:1fr!important}
+  [data-contact-grid]{grid-template-columns:1fr!important}
+  [data-footer-grid]{grid-template-columns:1fr!important;gap:28px!important}
+}
+@media(max-width:860px){
+  [data-desktop-nav]{display:none!important}
+  [data-cta-nav]{display:none!important}
+  [data-burger]{display:flex!important}
+}
+</style>
+</helmet>
+
+<div style="position:relative;width:100%;min-height:100vh">
+
+<canvas data-particles="1" style="position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none"></canvas>
+<div style="position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(1200px 700px at 78% -8%,rgba(56,189,248,.16),transparent 60%),radial-gradient(900px 600px at 8% 18%,rgba(124,58,237,.13),transparent 60%),radial-gradient(900px 700px at 50% 120%,rgba(34,211,238,.10),transparent 60%)"></div>
+<div style="position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;background-image:linear-gradient(rgba(56,189,248,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(56,189,248,.05) 1px,transparent 1px);background-size:64px 64px;animation:gridmove 9s linear infinite;mask-image:radial-gradient(circle at 50% 30%,black,transparent 85%);-webkit-mask-image:radial-gradient(circle at 50% 30%,black,transparent 85%)"></div>
+
+<div style="position:relative;z-index:5">
+
+<!-- ============ NAV ============ -->
+<nav style="position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px clamp(18px,5vw,56px);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:rgba(4,6,12,.55);border-bottom:1px solid rgba(56,189,248,.12)">
+  <a href="#home" style="display:flex;align-items:center;gap:12px">
+    <span style="position:relative;width:38px;height:38px;display:grid;place-items:center">
+      <span style="position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(56,189,248,.55);box-shadow:0 0 18px rgba(56,189,248,.5)"></span>
+      <span style="position:absolute;inset:6px;border-radius:50%;border:1px solid rgba(34,211,238,.5);animation:spinslow 7s linear infinite"></span>
+      <span style="width:8px;height:8px;border-radius:50%;background:#38bdf8;box-shadow:0 0 12px #38bdf8"></span>
+    </span>
+    <span style="display:flex;flex-direction:column;line-height:1.05">
+      <span style="font-family:'Space Grotesk';font-weight:700;font-size:18px;letter-spacing:.5px">Coorg Minds</span>
+      <span style="font-size:9px;letter-spacing:2px;color:rgba(56,189,248,.7);font-family:'JetBrains Mono';margin-top:4px">TRANSFORMING BUSINESS WITH AI</span>
+    </span>
+  </a>
+
+  <div style="display:flex;align-items:center;gap:6px" data-desktop-nav="1">
+    <a href="#about" style="padding:8px 13px;font-size:13.5px;color:rgba(231,240,251,.78);border-radius:8px" onmouseenter="{{ navHover }}" onmouseleave="{{ navOut }}">{{ t.nav.about }}</a>
+    <a href="#services" style="padding:8px 13px;font-size:13.5px;color:rgba(231,240,251,.78);border-radius:8px">{{ t.nav.services }}</a>
+    <a href="#work" style="padding:8px 13px;font-size:13.5px;color:rgba(231,240,251,.78);border-radius:8px">{{ t.nav.work }}</a>
+    <a href="#calculator" style="padding:8px 13px;font-size:13.5px;color:rgba(231,240,251,.78);border-radius:8px">{{ t.nav.quote }}</a>
+    <a href="#team" style="padding:8px 13px;font-size:13.5px;color:rgba(231,240,251,.78);border-radius:8px">{{ t.nav.team }}</a>
+    <a href="#contact" style="padding:8px 13px;font-size:13.5px;color:rgba(231,240,251,.78);border-radius:8px">{{ t.nav.contact }}</a>
+  </div>
+
+  <div style="display:flex;align-items:center;gap:10px">
+    <div style="display:flex;border:1px solid rgba(56,189,248,.25);border-radius:999px;overflow:hidden;font-size:11px;font-family:'JetBrains Mono'">
+      <button onclick="{{ setEn }}" style="{{ enBtnStyle }}">EN</button>
+      <button onclick="{{ setKn }}" style="{{ knBtnStyle }}">ಕನ್ನಡ</button>
+    </div>
+    <a href="#calculator" data-cta-nav="1" style="display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;font-size:13px;font-weight:600;color:#04060c;background:linear-gradient(90deg,#38bdf8,#22d3ee);box-shadow:0 0 22px rgba(56,189,248,.45)">{{ t.nav.demo }}</a>
+    <button data-burger="1" onclick="{{ toggleNav }}" aria-label="Menu" style="display:none;width:40px;height:40px;border-radius:10px;border:1px solid rgba(56,189,248,.25);background:rgba(255,255,255,.04);color:#e7f0fb;cursor:pointer;align-items:center;justify-content:center">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+    </button>
+  </div>
+</nav>
+
+<sc-if value="{{ navOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;top:71px;left:0;right:0;z-index:49;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:rgba(4,6,12,.92);border-bottom:1px solid rgba(56,189,248,.15);padding:14px 22px;display:flex;flex-direction:column;gap:4px">
+    <a href="#about" onclick="{{ closeNav }}" style="padding:12px 8px;border-bottom:1px solid rgba(255,255,255,.05)">{{ t.nav.about }}</a>
+    <a href="#services" onclick="{{ closeNav }}" style="padding:12px 8px;border-bottom:1px solid rgba(255,255,255,.05)">{{ t.nav.services }}</a>
+    <a href="#work" onclick="{{ closeNav }}" style="padding:12px 8px;border-bottom:1px solid rgba(255,255,255,.05)">{{ t.nav.work }}</a>
+    <a href="#calculator" onclick="{{ closeNav }}" style="padding:12px 8px;border-bottom:1px solid rgba(255,255,255,.05)">{{ t.nav.quote }}</a>
+    <a href="#team" onclick="{{ closeNav }}" style="padding:12px 8px;border-bottom:1px solid rgba(255,255,255,.05)">{{ t.nav.team }}</a>
+    <a href="#contact" onclick="{{ closeNav }}" style="padding:12px 8px">{{ t.nav.contact }}</a>
+  </div>
+</sc-if>
+
+<!-- ============ HERO ============ -->
+<section id="home" style="position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 22px 80px">
+  <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(560px,90vw);height:min(560px,90vw);pointer-events:none;z-index:0">
+    <div style="position:absolute;inset:0;border-radius:50%;border:1px solid rgba(56,189,248,.14);animation:spinslow 30s linear infinite"></div>
+    <div style="position:absolute;inset:48px;border-radius:50%;border:1px dashed rgba(34,211,238,.18);animation:spinrev 24s linear infinite"></div>
+    <div style="position:absolute;inset:110px;border-radius:50%;border:1px solid rgba(124,58,237,.18);animation:spinslow 18s linear infinite"></div>
+    <div style="position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.12),transparent 62%);animation:pulseglow 5s ease-in-out infinite"></div>
+  </div>
+
+  <div style="position:relative;z-index:2;max-width:920px">
+    <div style="display:inline-flex;align-items:center;gap:9px;padding:7px 15px;border-radius:999px;border:1px solid rgba(56,189,248,.28);background:rgba(56,189,248,.06);font-size:12px;font-family:'JetBrains Mono';letter-spacing:1px;color:#7dd3fc;margin-bottom:26px">
+      <span style="width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 10px #34d399;animation:blink 1.6s infinite"></span>{{ t.hero.badge }}
+    </div>
+    <h1 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(40px,8vw,84px);line-height:1.02;letter-spacing:-1.5px;margin-bottom:22px">
+      {{ t.hero.l1 }}<br><span style="background:linear-gradient(90deg,#38bdf8,#22d3ee,#7c3aed,#38bdf8);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradslide 5s linear infinite">{{ t.hero.l2 }}</span>
+    </h1>
+    <p style="max-width:640px;margin:0 auto 38px;font-size:clamp(15px,2vw,19px);line-height:1.65;color:rgba(231,240,251,.72)">{{ t.hero.sub }}</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <a href="#calculator" style="display:inline-flex;align-items:center;gap:9px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:15px;color:#04060c;background:linear-gradient(90deg,#38bdf8,#22d3ee);box-shadow:0 0 30px rgba(56,189,248,.5)">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>{{ t.hero.book }}
+      </a>
+      <a href="#services" style="display:inline-flex;align-items:center;gap:9px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:15px;color:#e7f0fb;border:1px solid rgba(56,189,248,.35);background:rgba(255,255,255,.03);backdrop-filter:blur(8px)">{{ t.hero.explore }}
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+      </a>
+    </div>
+  </div>
+
+  </section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" style="position:relative;max-width:1180px;margin:0 auto;padding:90px clamp(18px,5vw,40px)">
+  <div data-reveal="" style="text-align:center;margin-bottom:54px">
+    <div style="font-family:'JetBrains Mono';font-size:12px;letter-spacing:4px;color:#38bdf8;margin-bottom:14px">{{ t.about.kicker }}</div>
+    <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,5vw,52px);letter-spacing:-1px">{{ t.about.title }}</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px">
+    <div data-reveal="" style="grid-column:span 2;min-width:280px;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid rgba(56,189,248,.16);border-radius:20px;padding:34px;backdrop-filter:blur(12px)">
+      <h3 style="font-family:'Space Grotesk';font-size:22px;font-weight:600;margin-bottom:14px;color:#7dd3fc">{{ t.about.whoTitle }}</h3>
+      <p style="font-size:15.5px;line-height:1.75;color:rgba(231,240,251,.74)">{{ t.about.whoBody }}</p>
+    </div>
+    <div data-reveal="" style="background:linear-gradient(160deg,rgba(56,189,248,.08),rgba(255,255,255,.015));border:1px solid rgba(56,189,248,.18);border-radius:20px;padding:30px;backdrop-filter:blur(12px)">
+      <div style="width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.3);margin-bottom:16px;color:#38bdf8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div>
+      <h3 style="font-family:'Space Grotesk';font-size:19px;font-weight:600;margin-bottom:10px">{{ t.about.missionTitle }}</h3>
+      <p style="font-size:14.5px;line-height:1.7;color:rgba(231,240,251,.7)">{{ t.about.missionBody }}</p>
+    </div>
+    <div data-reveal="" style="background:linear-gradient(160deg,rgba(124,58,237,.1),rgba(255,255,255,.015));border:1px solid rgba(124,58,237,.22);border-radius:20px;padding:30px;backdrop-filter:blur(12px)">
+      <div style="width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(124,58,237,.14);border:1px solid rgba(124,58,237,.35);margin-bottom:16px;color:#a78bfa"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"></path><circle cx="12" cy="12" r="3"></circle></svg></div>
+      <h3 style="font-family:'Space Grotesk';font-size:19px;font-weight:600;margin-bottom:10px">{{ t.about.visionTitle }}</h3>
+      <p style="font-size:14.5px;line-height:1.7;color:rgba(231,240,251,.7)">{{ t.about.visionBody }}</p>
+    </div>
+    <div data-reveal="" style="grid-column:span 2;min-width:280px;background:linear-gradient(160deg,rgba(34,211,238,.07),rgba(255,255,255,.015));border:1px solid rgba(34,211,238,.2);border-radius:20px;padding:30px;backdrop-filter:blur(12px)">
+      <h3 style="font-family:'Space Grotesk';font-size:19px;font-weight:600;margin-bottom:10px;color:#67e8f9">{{ t.about.trustTitle }}</h3>
+      <p style="font-size:14.5px;line-height:1.7;color:rgba(231,240,251,.72)">{{ t.about.trustBody }}</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" style="position:relative;max-width:1180px;margin:0 auto;padding:70px clamp(18px,5vw,40px)">
+  <div data-reveal="" style="text-align:center;margin-bottom:50px">
+    <div style="font-family:'JetBrains Mono';font-size:12px;letter-spacing:4px;color:#38bdf8;margin-bottom:14px">{{ t.services.kicker }}</div>
+    <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,5vw,52px);letter-spacing:-1px">{{ t.services.title }}</h2>
+    <p style="max-width:560px;margin:14px auto 0;color:rgba(231,240,251,.65);font-size:15.5px;line-height:1.6">{{ t.services.sub }}</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px">
+    <sc-for list="{{ services }}" as="s" hint-placeholder-count="6">
+      <div data-reveal="" data-tilt="" style="position:relative;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid rgba(56,189,248,.15);border-radius:20px;padding:30px;backdrop-filter:blur(12px);overflow:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s,border-color .4s">
+        <div style="position:absolute;top:-40px;right:-40px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.16),transparent 70%);pointer-events:none"></div>
+        <div style="width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.28);color:#38bdf8;margin-bottom:18px" data-icon="{{ s.icon }}"></div>
+        <h3 style="font-family:'Space Grotesk';font-size:20px;font-weight:600;margin-bottom:9px">{{ s.title }}</h3>
+        <p style="font-size:14.5px;line-height:1.65;color:rgba(231,240,251,.68)">{{ s.desc }}</p>
+        <div style="margin-top:18px;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-family:'JetBrains Mono';color:#7dd3fc">{{ s.tag }}</div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section id="why" style="position:relative;max-width:1180px;margin:0 auto;padding:70px clamp(18px,5vw,40px)">
+  <div data-reveal="" style="text-align:center;margin-bottom:50px">
+    <div style="font-family:'JetBrains Mono';font-size:12px;letter-spacing:4px;color:#38bdf8;margin-bottom:14px">{{ t.why.kicker }}</div>
+    <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,5vw,52px);letter-spacing:-1px">{{ t.why.title }}</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px">
+    <sc-for list="{{ features }}" as="f" hint-placeholder-count="6">
+      <div data-reveal="" style="display:flex;gap:16px;align-items:flex-start;background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:1px solid rgba(56,189,248,.13);border-radius:16px;padding:24px;backdrop-filter:blur(10px)">
+        <div style="flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.26);color:#38bdf8" data-icon="{{ f.icon }}"></div>
+        <div>
+          <h3 style="font-family:'Space Grotesk';font-size:17px;font-weight:600;margin-bottom:6px">{{ f.title }}</h3>
+          <p style="font-size:13.8px;line-height:1.6;color:rgba(231,240,251,.65)">{{ f.desc }}</p>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- ============ OUR WORK ============ -->
+<section id="work" style="position:relative;max-width:1180px;margin:0 auto;padding:70px clamp(18px,5vw,40px)">
+  <div data-reveal="" style="text-align:center;margin-bottom:50px">
+    <div style="font-family:'JetBrains Mono';font-size:12px;letter-spacing:4px;color:#38bdf8;margin-bottom:14px">{{ t.work.kicker }}</div>
+    <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,5vw,52px);letter-spacing:-1px">{{ t.work.title }}</h2>
+    <p style="max-width:560px;margin:14px auto 0;color:rgba(231,240,251,.65);font-size:15px">{{ t.work.sub }}</p>
+  </div>
+  <div data-reveal="" style="max-width:720px;margin:0 auto 34px;position:relative;border-radius:20px;overflow:hidden;border:1px solid rgba(56,189,248,.28);box-shadow:0 0 50px rgba(56,189,248,.16);background:#04060c">
+    <div style="position:absolute;top:14px;left:14px;z-index:2;display:inline-flex;align-items:center;gap:7px;padding:6px 13px;border-radius:999px;background:rgba(4,6,12,.6);backdrop-filter:blur(8px);border:1px solid rgba(56,189,248,.3);font-size:11px;font-family:'JetBrains Mono';letter-spacing:1.5px;color:#7dd3fc">
+      <span style="width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 10px #34d399"></span>{{ t.work.reelLabel }}
+    </div>
+    <video data-promo-video="1" src="/coorg-assets/asset2.mp4" controls="" playsinline="" muted="" loop="" preload="metadata" style="width:100%;display:block;background:#04060c"></video>
+  </div>
+  <div style="columns:4 250px;column-gap:18px">
+    <sc-for list="{{ works }}" as="w" hint-placeholder-count="4">
+      <a href="{{ w.src }}" target="_blank" rel="noopener" data-reveal="" style="display:block;break-inside:avoid;margin-bottom:18px;position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(56,189,248,.18);background:rgba(255,255,255,.03);transition:transform .4s,box-shadow .4s,border-color .4s" onmouseenter="{{ workEnter }}" onmouseleave="{{ workLeave }}">
+        <img src="{{ w.src }}" alt="{{ w.label }}" loading="lazy" style="width:100%;display:block">
+        <div style="position:absolute;inset:0;display:flex;align-items:flex-end;padding:16px;background:linear-gradient(to top,rgba(4,6,12,.85),transparent 55%);opacity:0;transition:opacity .35s" data-work-overlay="1">
+          <span style="font-family:'Space Grotesk';font-weight:600;font-size:14px;color:#e7f0fb">{{ w.label }}</span>
+        </div>
+      </a>
+    </sc-for>
+  </div>
+  <div data-reveal="" style="text-align:center;margin-top:34px">
+    <a href="#calculator" style="display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:999px;font-weight:600;font-size:14.5px;color:#04060c;background:linear-gradient(90deg,#38bdf8,#22d3ee);box-shadow:0 0 24px rgba(56,189,248,.4)">{{ t.work.cta }}
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+    </a>
+  </div>
+</section>
+
+<!-- ============ QUOTATION CALCULATOR ============ -->
+<section id="calculator" style="position:relative;max-width:1180px;margin:0 auto;padding:70px clamp(18px,5vw,40px)">
+  <div data-reveal="" style="text-align:center;margin-bottom:46px">
+    <div style="font-family:'JetBrains Mono';font-size:12px;letter-spacing:4px;color:#38bdf8;margin-bottom:14px">{{ t.calc.kicker }}</div>
+    <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,5vw,52px);letter-spacing:-1px">{{ t.calc.title }}</h2>
+    <p style="max-width:560px;margin:14px auto 0;color:rgba(231,240,251,.65);font-size:15px">{{ t.calc.sub }}</p>
+  </div>
+  <div style="display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start" data-calc-grid="1">
+    <!-- selector -->
+    <div style="background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid rgba(56,189,248,.17);border-radius:20px;padding:26px;backdrop-filter:blur(12px)">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <sc-for list="{{ calc.items }}" as="it" hint-placeholder-count="6">
+          <div style="display:flex;align-items:center;gap:14px;padding:14px;border-radius:14px;border:1px solid {{ it.borderColor }};background:{{ it.rowBg }};transition:all .25s">
+            <div style="flex:none;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.26);color:#38bdf8" data-icon="{{ it.icon }}"></div>
+            <div style="flex:1;min-width:0">
+              <div style="font-weight:600;font-size:15px;font-family:'Space Grotesk'">{{ it.name }}</div>
+              <div style="font-size:12.5px;color:rgba(231,240,251,.55);font-family:'JetBrains Mono'">{{ it.priceText }} {{ t.calc.each }}</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;flex:none">
+              <button onclick="{{ it.dec }}" aria-label="decrease" style="width:32px;height:32px;border-radius:9px;border:1px solid rgba(56,189,248,.3);background:rgba(255,255,255,.04);color:#e7f0fb;cursor:pointer;font-size:18px;line-height:1">−</button>
+              <span style="min-width:26px;text-align:center;font-family:'JetBrains Mono';font-size:16px;font-weight:600">{{ it.qty }}</span>
+              <button onclick="{{ it.inc }}" aria-label="increase" style="width:32px;height:32px;border-radius:9px;border:1px solid rgba(56,189,248,.3);background:rgba(56,189,248,.12);color:#7dd3fc;cursor:pointer;font-size:18px;line-height:1">+</button>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+
+    <!-- preview -->
+    <div data-quote="1" style="position:sticky;top:90px;background:linear-gradient(165deg,rgba(56,189,248,.08),rgba(124,58,237,.05));border:1px solid rgba(56,189,248,.25);border-radius:20px;padding:28px;backdrop-filter:blur(14px);box-shadow:0 0 40px rgba(56,189,248,.12)">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px">
+        <div style="font-family:'Space Grotesk';font-weight:700;font-size:18px">{{ t.calc.quoteTitle }}</div>
+        <div style="font-size:10.5px;font-family:'JetBrains Mono';color:rgba(231,240,251,.5)">{{ calc.quoteNo }}</div>
+      </div>
+      <div style="font-size:11.5px;color:rgba(231,240,251,.5);font-family:'JetBrains Mono';margin-bottom:18px">{{ calc.dateStr }}</div>
+
+      <sc-if value="{{ calc.hasSelection }}" hint-placeholder-val="{{ true }}">
+        <div style="display:flex;flex-direction:column;gap:9px;padding-bottom:16px;border-bottom:1px dashed rgba(56,189,248,.25)">
+          <sc-for list="{{ calc.selected }}" as="sel" hint-placeholder-count="2">
+            <div style="display:flex;justify-content:space-between;gap:10px;font-size:13.5px"><span style="color:rgba(231,240,251,.82)">{{ sel.name }} <span style="color:rgba(231,240,251,.45);font-family:'JetBrains Mono'">×{{ sel.qty }}</span></span><span style="font-family:'JetBrains Mono';color:#e7f0fb">{{ sel.lineText }}</span></div>
+          </sc-for>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;padding:16px 0;border-top:1px solid rgba(56,189,248,.3)">
+          <span style="font-family:'Space Grotesk';font-weight:600;font-size:15px">{{ t.calc.total }}</span>
+          <span style="font-family:'Space Grotesk';font-weight:700;font-size:28px;color:#38bdf8">{{ calc.totalText }}</span>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:8px">
+          <button onclick="{{ calc.download }}" style="flex:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:12px;border-radius:11px;border:none;cursor:pointer;font-weight:600;font-size:13.5px;color:#04060c;background:linear-gradient(90deg,#38bdf8,#22d3ee);box-shadow:0 0 20px rgba(56,189,248,.4)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>{{ t.calc.download }}</button>
+          <button onclick="{{ calc.print }}" style="flex:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:12px 16px;border-radius:11px;cursor:pointer;font-weight:600;font-size:13.5px;color:#e7f0fb;border:1px solid rgba(56,189,248,.35);background:rgba(255,255,255,.04)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>{{ t.calc.print }}</button>
+        </div>
+      </sc-if>
+      <sc-if value="{{ calc.empty }}" hint-placeholder-val="{{ false }}">
+        <div style="text-align:center;padding:34px 10px;color:rgba(231,240,251,.5)">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="rgba(56,189,248,.4)" stroke-width="1.5" style="margin-bottom:12px"><path d="M9 11H1l8 8 8-8h-8z" opacity="0"></path><rect x="3" y="4" width="18" height="16" rx="2"></rect><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          <div style="font-size:14px">{{ t.calc.emptyMsg }}</div>
+        </div>
+      </sc-if>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section id="team" style="position:relative;max-width:1180px;margin:0 auto;padding:70px clamp(18px,5vw,40px)">
+  <div data-reveal="" style="text-align:center;margin-bottom:50px">
+    <div style="font-family:'JetBrains Mono';font-size:12px;letter-spacing:4px;color:#38bdf8;margin-bottom:14px">{{ t.team.kicker }}</div>
+    <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,5vw,52px);letter-spacing:-1px">{{ t.team.title }}</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px">
+    <sc-for list="{{ team }}" as="m" hint-placeholder-count="4">
+      <div data-reveal="" data-tilt="" style="position:relative;text-align:center;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid rgba(56,189,248,.15);border-radius:20px;overflow:hidden;backdrop-filter:blur(12px);transition:transform .4s,box-shadow .4s,border-color .4s">
+        <div style="position:relative;width:100%;height:300px">
+          <image-slot id="{{ m.slotId }}" src="{{ m.src }}" shape="rect" fit="cover" placeholder="{{ m.name }}" style="width:100%;height:100%;display:block"></image-slot>
+          <div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,transparent 55%,rgba(4,6,12,.55) 80%,rgba(4,6,12,.95))"></div>
+        </div>
+        <div style="padding:18px 22px 26px">
+          <h3 style="font-family:'Space Grotesk';font-size:19px;font-weight:600">{{ m.name }}</h3>
+          <div style="font-size:12.5px;font-family:'JetBrains Mono';letter-spacing:1.5px;color:#7dd3fc;margin-top:4px">{{ m.role }}</div>
+          <p style="font-size:13px;line-height:1.55;color:rgba(231,240,251,.6);margin-top:12px">{{ m.bio }}</p>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" style="position:relative;max-width:820px;margin:0 auto;padding:70px clamp(18px,5vw,40px)">
+  <div data-reveal="" style="text-align:center;margin-bottom:46px">
+    <div style="font-family:'JetBrains Mono';font-size:12px;letter-spacing:4px;color:#38bdf8;margin-bottom:14px">{{ t.faq.kicker }}</div>
+    <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,5vw,52px);letter-spacing:-1px">{{ t.faq.title }}</h2>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:12px">
+    <sc-for list="{{ faqs }}" as="q" hint-placeholder-count="5">
+      <div style="background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:1px solid rgba(56,189,248,.15);border-radius:14px;overflow:hidden;backdrop-filter:blur(10px)">
+        <button onclick="{{ q.toggle }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 22px;background:none;border:none;cursor:pointer;color:#e7f0fb;text-align:left">
+          <span style="font-family:'Space Grotesk';font-weight:500;font-size:16px">{{ q.q }}</span>
+          <span style="flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;border:1px solid rgba(56,189,248,.3);color:#38bdf8;font-size:18px;transition:transform .3s;transform:{{ q.iconRot }}">+</span>
+        </button>
+        <sc-if value="{{ q.open }}" hint-placeholder-val="{{ false }}">
+          <div style="padding:0 22px 20px;font-size:14.5px;line-height:1.7;color:rgba(231,240,251,.7)">{{ q.a }}</div>
+        </sc-if>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" style="position:relative;max-width:1180px;margin:0 auto;padding:70px clamp(18px,5vw,40px)">
+  <div data-reveal="" style="text-align:center;margin-bottom:50px">
+    <div style="font-family:'JetBrains Mono';font-size:12px;letter-spacing:4px;color:#38bdf8;margin-bottom:14px">{{ t.contact.kicker }}</div>
+    <h2 style="font-family:'Space Grotesk';font-weight:700;font-size:clamp(30px,5vw,52px);letter-spacing:-1px">{{ t.contact.title }}</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px" data-contact-grid="1">
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div data-reveal="" style="display:flex;gap:15px;align-items:center;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid rgba(56,189,248,.16);border-radius:16px;padding:22px;backdrop-filter:blur(12px)">
+        <div style="flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.3);color:#38bdf8"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></div>
+        <div><div style="font-size:12px;color:rgba(231,240,251,.5);font-family:'JetBrains Mono';letter-spacing:1px">{{ t.contact.phone }}</div><a href="tel:9483815172" style="font-size:17px;font-weight:600;font-family:'Space Grotesk'">+91 94838 15172</a></div>
+      </div>
+      <div data-reveal="" style="display:flex;gap:15px;align-items:flex-start;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid rgba(56,189,248,.16);border-radius:16px;padding:22px;backdrop-filter:blur(12px)">
+        <div style="flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(124,58,237,.14);border:1px solid rgba(124,58,237,.32);color:#a78bfa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
+        <div><div style="font-size:12px;color:rgba(231,240,251,.5);font-family:'JetBrains Mono';letter-spacing:1px;margin-bottom:4px">{{ t.contact.address }}</div><div style="font-size:14.5px;line-height:1.6;color:rgba(231,240,251,.82)">SMS School Campus,<br>Aramery Village, Virajpet,<br>Kodagu District, Karnataka</div></div>
+      </div>
+      <div data-reveal="" style="display:flex;gap:15px;align-items:center;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid rgba(56,189,248,.16);border-radius:16px;padding:22px;backdrop-filter:blur(12px)">
+        <div style="flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(34,211,238,.12);border:1px solid rgba(34,211,238,.3);color:#67e8f9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg></div>
+        <div><div style="font-size:12px;color:rgba(231,240,251,.5);font-family:'JetBrains Mono';letter-spacing:1px">{{ t.contact.email }}</div><a href="mailto:coorgminds@gmail.com" style="font-size:16px;font-weight:600;font-family:'Space Grotesk'">coorgminds@gmail.com</a></div>
+      </div>
+    </div>
+
+    <div data-reveal="" style="position:relative;min-height:300px;border-radius:16px;overflow:hidden;border:1px solid rgba(56,189,248,.16);background:linear-gradient(135deg,rgba(56,189,248,.08),rgba(124,58,237,.06));display:grid;place-items:center">
+      <div style="position:absolute;inset:0;opacity:.35;background-image:linear-gradient(rgba(56,189,248,.25) 1px,transparent 1px),linear-gradient(90deg,rgba(56,189,248,.25) 1px,transparent 1px);background-size:26px 26px"></div>
+      <div style="position:relative;text-align:center;color:rgba(231,240,251,.7)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" style="margin-bottom:8px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg><div style="font-size:12.5px;font-family:'JetBrains Mono';letter-spacing:1px">{{ t.contact.mapPlaceholder }}</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer style="position:relative;border-top:1px solid rgba(56,189,248,.14);margin-top:50px;padding:54px clamp(18px,5vw,40px) 30px;background:rgba(4,6,12,.6);backdrop-filter:blur(10px)">
+  <div style="max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px" data-footer-grid="1">
+    <div>
+      <a href="#home" style="display:flex;align-items:center;gap:12px;margin-bottom:16px">
+        <span style="position:relative;width:36px;height:36px;display:grid;place-items:center"><span style="position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(56,189,248,.5);box-shadow:0 0 16px rgba(56,189,248,.45)"></span><span style="width:7px;height:7px;border-radius:50%;background:#38bdf8;box-shadow:0 0 10px #38bdf8"></span></span>
+        <span style="font-family:'Space Grotesk';font-weight:700;font-size:18px">Coorg Minds</span>
+      </a>
+      <div style="font-family:'Space Grotesk';font-weight:600;font-size:14px;margin-bottom:12px;background:linear-gradient(90deg,#38bdf8,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent">Transforming business with AI</div>
+      <p style="font-size:13.5px;line-height:1.6;color:rgba(231,240,251,.6);max-width:300px">{{ t.footer.blurb }}</p>
+    </div>
+    <div>
+      <div style="font-family:'JetBrains Mono';font-size:12px;letter-spacing:2px;color:#7dd3fc;margin-bottom:16px">{{ t.footer.linksTitle }}</div>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:13.5px;color:rgba(231,240,251,.65)">
+        <a href="#about">{{ t.nav.about }}</a><a href="#services">{{ t.nav.services }}</a><a href="#calculator">{{ t.nav.quote }}</a><a href="#team">{{ t.nav.team }}</a>
+      </div>
+    </div>
+    <div>
+      <div style="font-family:'JetBrains Mono';font-size:12px;letter-spacing:2px;color:#7dd3fc;margin-bottom:16px">{{ t.footer.reachTitle }}</div>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:13.5px;color:rgba(231,240,251,.65)">
+        <a href="tel:9483815172">+91 94838 15172</a><a href="mailto:coorgminds@gmail.com">coorgminds@gmail.com</a><span>Virajpet, Kodagu</span><span>Karnataka, India</span>
+      </div>
+    </div>
+  </div>
+  <div style="max-width:1180px;margin:30px auto 0;padding-top:26px;border-top:1px solid rgba(255,255,255,.06);display:flex;flex-direction:column;align-items:center;gap:14px">
+    <span style="font-size:11px;letter-spacing:3px;text-transform:uppercase;color:rgba(231,240,251,.45);font-family:'JetBrains Mono'">{{ t.footer.supported }}</span>
+    <div style="display:inline-flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:center;padding:13px 24px;border-radius:16px;border:1px solid rgba(56,189,248,.3);background:linear-gradient(120deg,rgba(56,189,248,.1),rgba(124,58,237,.08));backdrop-filter:blur(10px);box-shadow:0 0 26px rgba(56,189,248,.16)">
+      <a href="https://smsacearamery.edu.in/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center">
+        <img src="/coorg-assets/asset0.png" alt="S.M.S Academy of Central Education" style="height:38px;width:auto;display:block">
+      </a>
+      <span style="font-family:'Space Grotesk';font-weight:600;font-size:14.5px;text-align:center;background:linear-gradient(90deg,#38bdf8,#67e8f9,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent">S.M.S Academy of Central Education, Aramery and Yaticorp</span>
+      <a href="https://www.yaticorp.com/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center">
+        <img src="/coorg-assets/asset1.png" alt="Yaticorp" style="height:26px;width:auto;display:block">
+      </a>
+    </div>
+  </div>
+  <div style="max-width:1180px;margin:18px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:rgba(231,240,251,.5);font-family:'JetBrains Mono'">
+    <span>© 2026 Coorg Minds. {{ t.footer.rights }}</span><span>{{ t.footer.made }}</span>
+  </div>
+</footer>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:900},&quot;defaultLanguage&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;English&quot;,&quot;Kannada&quot;],&quot;default&quot;:&quot;English&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Site&quot;},&quot;showParticles&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Site&quot;}}">
+class Component extends DCLogic {
+  state = { lang:(this.props.defaultLanguage==='Kannada'?'kn':'en'), navOpen:false, openFaq:0,
+    quantities:{ poster:2, reel:1, webBasic:0, webPro:0, song:0, deck:0 } };
+
+  SERVICES = [
+    { id:'poster', price:300, icon:'poster' },
+    { id:'reel', price:1499, icon:'reel' },
+    { id:'webBasic', price:5000, icon:'web' },
+    { id:'webPro', price:12000, icon:'web' },
+    { id:'song', price:300, icon:'song' },
+    { id:'deck', price:999, icon:'deck' },
+  ];
+
+  ICONS = {
+    poster:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>',
+    reel:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none"/></svg>',
+    ad:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m3 11 18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>',
+    web:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
+    song:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
+    deck:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M2 3h20v14H2z"/><path d="m8 21 4-4 4 4"/><path d="M12 17v4"/></svg>',
+    bolt:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
+    cpu:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>',
+    tag:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41 13.42 20.59a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>',
+    target:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>',
+    spark:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v3m0 12v3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M3 12h3m12 0h3M5.6 18.4l2.1-2.1m8.6-8.6 2.1-2.1"/></svg>',
+    chat:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+  };
+
+  TR = {
+    en: {
+      nav:{ about:'About', services:'Services', pricing:'Pricing', quote:'Quotation', team:'Team', contact:'Contact', demo:'Book Demo', work:'Work' },
+      hero:{ badge:'AI SYSTEMS ONLINE', l1:'Transform your', l2:'business with AI',
+        sub:'Coorg Minds is an AI-powered creative & technology studio. Posters, reels, ads, websites, AI songs and decks — engineered with intelligence and delivered the same day, whenever possible.',
+        book:'Book Demo', explore:'Explore Services', supported:'Supported by' },
+      stats:{ projects:'Projects Delivered', clients:'Happy Clients', services:'Core Services', delivery:'Avg. Turnaround' },
+      about:{ kicker:'WHO WE ARE', title:'Intelligence meets creativity',
+        whoTitle:'A studio built for speed', whoBody:'Coorg Minds is an AI-powered creative and technology company from Kodagu, Karnataka. We help businesses grow through intelligent digital solutions — combining cutting-edge AI with human creative direction. From a single poster to a complete business website, we move fast without compromising on quality, and we deliver within the same day whenever possible.',
+        missionTitle:'Our Mission', missionBody:'To make professional, premium-quality creative and technology accessible to every business through the power of AI — fast, affordable, and beautifully crafted.',
+        visionTitle:'Our Vision', visionBody:'To become the most trusted AI creative partner for growing businesses, where ideas become polished reality in hours, not weeks.',
+        trustTitle:'Why businesses trust us', trustBody:'We pair AI efficiency with real creative oversight, so every deliverable is on-brand, business-ready and refined. Transparent pricing, same-day turnaround, and dependable support mean you always know what you are getting — and when.' },
+      services:{ kicker:'WHAT WE DO', title:'Services engineered with AI', sub:'Six core capabilities, each delivered with intelligence, polish and speed.' },
+      svc:{
+        poster:{ t:'AI-Generated Posters', d:'Scroll-stopping poster designs generated and refined with AI for events, launches and campaigns.', tag:'24h delivery' },
+        reel:{ t:'Social Media Reels', d:'Short-form reels and edits crafted to grow reach and engagement across every platform.', tag:'Trend-ready' },
+        ad:{ t:'Advertisement Creatives', d:'High-converting ad creatives and copy tuned for performance on Meta, Google and beyond.', tag:'Conversion-led' },
+        webBasic:{ t:'Website — Basic', d:'A fast, responsive single-page business website with a clean premium design.', tag:'Single page' },
+        webPro:{ t:'Website — Multi-Page', d:'Multi-page website with image galleries and one embedded video — built to scale.', tag:'Multi-page + video' },
+        song:{ t:'AI Song Composition', d:'Original jingles and full tracks composed with AI for brands, ads and celebrations.', tag:'Royalty-free' },
+        deck:{ t:'Professional Presentations', d:'Investor-grade decks and pitch presentations that make your story impossible to ignore.', tag:'Pitch-perfect' } },
+      why:{ kicker:'WHY CHOOSE US', title:'Built different, by design' },
+      work:{ kicker:'OUR WORK', title:'Sample work we’ve crafted', sub:'A glimpse of posters, brand sheets and campaign creatives delivered with AI.', cta:'Want something like this? Get a quote', reelLabel:'FEATURED REEL',
+        items:['Resort & Hospitality Poster','Jewellery Brand Flyer','Cookie Brand Identity Sheet','Resort Launch Campaign'] },
+      feat:{
+        same:{ t:'Same-Day Delivery', d:'Most projects ship within 24 hours — no long waits, no missed launches.' },
+        ai:{ t:'AI-Powered Workflow', d:'AI accelerates every step, so you get more output for less, faster.' },
+        price:{ t:'Affordable Pricing', d:'Premium quality at startup-friendly rates with fully transparent quotes.' },
+        biz:{ t:'Business-Focused', d:'Every deliverable is built to drive real growth, not just look good.' },
+        creative:{ t:'Creative Excellence', d:'Human creative direction ensures everything is refined and on-brand.' },
+        support:{ t:'Fast Support', d:'Quick, friendly responses and revisions whenever you need them.' } },
+      pricing:{ kicker:'PRICING', title:'Simple, transparent plans', sub:'Pick a starting point — or build a custom quote in the calculator below.', popular:'POPULAR', cta:'Book Demo' },
+      plans:{
+        starter:{ name:'Starter', price:'₹2,999', unit:'/project', desc:'Perfect for a single deliverable or a quick brand boost.', f:['1 service of your choice','AI-generated draft + 1 revision','Same-day delivery','Standard support'] },
+        pro:{ name:'Professional', price:'₹9,999', unit:'/month', desc:'For growing businesses that need consistent creative output.', f:['Up to 12 deliverables / month','Posters, reels & ad creatives','Priority same-day delivery','Dedicated creative manager','2 free revisions each'] },
+        ent:{ name:'Enterprise', price:'Custom', unit:'', desc:'Full creative & tech partnership, tailored to your scale.', f:['Unlimited deliverables','Websites + AI songs + decks','Same-day priority queue','Strategy & brand consulting','24/7 premium support'] } },
+      calc:{ kicker:'INSTANT QUOTE', title:'Quotation Calculator', sub:'Select your services and quantities to build a professional quote in seconds.',
+        each:'each', gstLabel:'Include GST (18%)', quoteTitle:'Quotation', subtotal:'Subtotal', gst:'GST (18%)', total:'Total', download:'Download PDF', print:'Print', emptyMsg:'Add a service to build your quote' },
+      team:{ kicker:'THE MINDS', title:'Meet the team' },
+      members:{
+        ceo:{ role:'CEO', bio:'Leads vision, partnerships and the creative direction of Coorg Minds.' },
+        cfo:{ role:'CFO', bio:'Drives finance, transparent pricing and sustainable growth.' },
+        coo:{ role:'COO', bio:'Owns operations and our same-day delivery promise.' },
+        cto:{ role:'CTO', bio:'Architects the AI workflow and technology behind every build.' } },
+      test:{ kicker:'TESTIMONIALS', title:'Loved by businesses' },
+      reviews:[
+        { q:'Coorg Minds delivered our full website and launch posters in a single day. The quality genuinely felt premium — like an agency three times the price.', name:'Client Name', role:'Founder, Retail Brand', initial:'R' },
+        { q:'The reels they made tripled our engagement in two weeks. Fast, creative and incredibly easy to work with.', name:'Client Name', role:'Marketing Lead, D2C', initial:'M' },
+        { q:'From quote to delivery everything was transparent and quick. Our pitch deck closed our first investor meeting.', name:'Client Name', role:'Co-founder, SaaS', initial:'S' } ],
+      faq:{ kicker:'FAQ', title:'Questions, answered' },
+      faqs:[
+        { q:'How fast can you deliver?', a:'Most single deliverables — posters, reels, ads and decks — ship within the same day. Larger projects like full websites are scoped up front with a clear, fast timeline.' },
+        { q:'How does the AI workflow work?', a:'We use AI to accelerate ideation, drafting and production, then a human creative lead refines every output so it is on-brand and business-ready. You get speed without sacrificing quality.' },
+        { q:'Is pricing really transparent?', a:'Yes. Use the Quotation Calculator above to build an instant estimate, including optional GST, and download it as a PDF. No hidden fees.' },
+        { q:'Do you offer revisions?', a:'Every plan includes revisions. The exact number depends on the deliverable and plan, and is always agreed before we start.' },
+        { q:'Can you work with my existing brand?', a:'Absolutely. Share your brand assets and guidelines and we will match your fonts, colours and tone across everything we create.' },
+        { q:'How do I get started?', a:'Build a quote in the calculator or use the contact form below — we will reply quickly to book your demo and kick things off.' } ],
+      contact:{ kicker:'GET IN TOUCH', title:'Let’s build something', phone:'PHONE', address:'ADDRESS', email:'EMAIL', mapPlaceholder:'Google Maps — embed here', formTitle:'Send us a message', name:'Name', namePh:'Your name', emailLabel:'Email', message:'Message', messagePh:'Tell us about your project…', send:'Send Message', thanks:'Thanks! We’ll get back to you shortly.' },
+      footer:{ blurb:'AI-powered creative & technology studio helping businesses grow — delivered the same day, whenever possible.', linksTitle:'EXPLORE', reachTitle:'REACH US', rights:'All rights reserved.', made:'Engineered with AI · Kodagu, India', supported:'Supported by' },
+    },
+    kn: {
+      nav:{ about:'ನಮ್ಮ ಬಗ್ಗೆ', services:'ಸೇವೆಗಳು', pricing:'ಬೆಲೆ', quote:'ಉಲ್ಲೇಖ', team:'ತಂಡ', contact:'ಸಂಪರ್ಕ', demo:'ಡೆಮೋ ಬುಕ್', work:'ಕೆಲಸ' },
+      hero:{ badge:'AI ವ್ಯವಸ್ಥೆ ಆನ್‌ಲೈನ್', l1:'AI ಯಿಂದ ನಿಮ್ಮ', l2:'ವ್ಯವಹಾರ ಪರಿವರ್ತಿಸಿ',
+        sub:'ಕೂರ್ಗ್ ಮೈಂಡ್ಸ್ ಒಂದು AI-ಚಾಲಿತ ಕ್ರಿಯೇಟಿವ್ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಸ್ಟುಡಿಯೋ. ಪೋಸ್ಟರ್‌ಗಳು, ರೀಲ್‌ಗಳು, ಜಾಹೀರಾತುಗಳು, ವೆಬ್‌ಸೈಟ್‌ಗಳು, AI ಹಾಡುಗಳು ಮತ್ತು ಡೆಕ್‌ಗಳು — ಸಾಧ್ಯವಾದಾಗ ಅದೇ ದಿನ ತಲುಪಿಸಲಾಗುತ್ತದೆ.',
+        book:'ಡೆಮೋ ಬುಕ್ ಮಾಡಿ', explore:'ಸೇವೆಗಳನ್ನು ನೋಡಿ', supported:'ಬೆಂಬಲಿತ' },
+      stats:{ projects:'ಪೂರ್ಣಗೊಂಡ ಯೋಜನೆಗಳು', clients:'ಸಂತೃಪ್ತ ಗ್ರಾಹಕರು', services:'ಪ್ರಮುಖ ಸೇವೆಗಳು', delivery:'ಸರಾಸರಿ ಸಮಯ' },
+      about:{ kicker:'ನಾವು ಯಾರು', title:'ಬುದ್ಧಿಮತ್ತೆ ಮತ್ತು ಸೃಜನಶೀಲತೆ',
+        whoTitle:'ವೇಗಕ್ಕಾಗಿ ನಿರ್ಮಿಸಿದ ಸ್ಟುಡಿಯೋ', whoBody:'ಕೂರ್ಗ್ ಮೈಂಡ್ಸ್ ಕೊಡಗು, ಕರ್ನಾಟಕದ AI-ಚಾಲಿತ ಕ್ರಿಯೇಟಿವ್ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಕಂಪನಿ. ಬುದ್ಧಿವಂತ ಡಿಜಿಟಲ್ ಪರಿಹಾರಗಳ ಮೂಲಕ ನಾವು ವ್ಯವಹಾರಗಳ ಬೆಳವಣಿಗೆಗೆ ಸಹಾಯ ಮಾಡುತ್ತೇವೆ — ಅತ್ಯಾಧುನಿಕ AI ಯನ್ನು ಮಾನವ ಸೃಜನಶೀಲತೆಯೊಂದಿಗೆ ಸಂಯೋಜಿಸಿ, ಗುಣಮಟ್ಟ ಬಿಡದೆ ವೇಗವಾಗಿ ಮತ್ತು ಸಾಧ್ಯವಾದಾಗ ಅದೇ ದಿನ ತಲುಪಿಸುತ್ತೇವೆ.',
+        missionTitle:'ನಮ್ಮ ಧ್ಯೇಯ', missionBody:'AI ಶಕ್ತಿಯ ಮೂಲಕ ಪ್ರತಿ ವ್ಯವಹಾರಕ್ಕೂ ವೃತ್ತಿಪರ, ಪ್ರೀಮಿಯಂ ಗುಣಮಟ್ಟದ ಸೃಜನಶೀಲತೆಯನ್ನು ತಲುಪಿಸುವುದು — ವೇಗವಾಗಿ, ಕೈಗೆಟುಕುವ ದರದಲ್ಲಿ.',
+        visionTitle:'ನಮ್ಮ ದೃಷ್ಟಿ', visionBody:'ಬೆಳೆಯುತ್ತಿರುವ ವ್ಯವಹಾರಗಳಿಗೆ ಅತ್ಯಂತ ವಿಶ್ವಾಸಾರ್ಹ AI ಕ್ರಿಯೇಟಿವ್ ಪಾಲುದಾರನಾಗುವುದು.',
+        trustTitle:'ವ್ಯವಹಾರಗಳು ನಮ್ಮನ್ನು ಏಕೆ ನಂಬುತ್ತವೆ', trustBody:'ನಾವು AI ದಕ್ಷತೆಯನ್ನು ನಿಜವಾದ ಸೃಜನಶೀಲ ಮೇಲ್ವಿಚಾರಣೆಯೊಂದಿಗೆ ಸೇರಿಸುತ್ತೇವೆ. ಪಾರದರ್ಶಕ ಬೆಲೆ, ಅದೇ ದಿನದ ತಲುಪಿಕೆ ಮತ್ತು ವಿಶ್ವಾಸಾರ್ಹ ಬೆಂಬಲ.' },
+      services:{ kicker:'ನಾವು ಏನು ಮಾಡುತ್ತೇವೆ', title:'AI ಯಿಂದ ರೂಪಿಸಿದ ಸೇವೆಗಳು', sub:'ಆರು ಪ್ರಮುಖ ಸೇವೆಗಳು, ಪ್ರತಿಯೊಂದೂ ಬುದ್ಧಿಮತ್ತೆ ಮತ್ತು ವೇಗದೊಂದಿಗೆ.' },
+      svc:{
+        poster:{ t:'AI ಪೋಸ್ಟರ್‌ಗಳು', d:'ಕಾರ್ಯಕ್ರಮಗಳು ಮತ್ತು ಪ್ರಚಾರಗಳಿಗಾಗಿ AI ಯಿಂದ ರಚಿಸಿದ ಆಕರ್ಷಕ ಪೋಸ್ಟರ್‌ಗಳು.', tag:'24 ಗಂಟೆ' },
+        reel:{ t:'ಸೋಷಿಯಲ್ ಮೀಡಿಯಾ ರೀಲ್‌ಗಳು', d:'ತಲುಪು ಮತ್ತು ತೊಡಗಿಸಿಕೊಳ್ಳುವಿಕೆಯನ್ನು ಬೆಳೆಸಲು ರಚಿಸಿದ ಶಾರ್ಟ್ ರೀಲ್‌ಗಳು.', tag:'ಟ್ರೆಂಡ್ ಸಿದ್ಧ' },
+        ad:{ t:'ಜಾಹೀರಾತು ಕ್ರಿಯೇಟಿವ್‌ಗಳು', d:'Meta, Google ಗಾಗಿ ಹೆಚ್ಚಿನ ಪರಿವರ್ತನೆಯ ಜಾಹೀರಾತುಗಳು.', tag:'ಪರಿವರ್ತನೆ' },
+        webBasic:{ t:'ವೆಬ್‌ಸೈಟ್ — ಬೇಸಿಕ್', d:'ಕ್ಲೀನ್ ಪ್ರೀಮಿಯಂ ವಿನ್ಯಾಸದ ವೇಗದ ಸಿಂಗಲ್-ಪೇಜ್ ವ್ಯವಹಾರ ವೆಬ್‌ಸೈಟ್.', tag:'ಒಂದು ಪುಟ' },
+        webPro:{ t:'ವೆಬ್‌ಸೈಟ್ — ಮಲ್ಟಿ-ಪೇಜ್', d:'ಚಿತ್ರ ಗ್ಯಾಲರಿ ಮತ್ತು ಒಂದು ವೀಡಿಯೊ ಸಹಿತ ಬಹು-ಪುಟ ವೆಬ್‌ಸೈಟ್.', tag:'ಬಹು ಪುಟ + ವೀಡಿಯೊ' },
+        song:{ t:'AI ಹಾಡು ರಚನೆ', d:'ಬ್ರ್ಯಾಂಡ್‌ಗಳಿಗೆ AI ಯಿಂದ ರಚಿಸಿದ ಮೂಲ ಜಿಂಗಲ್‌ಗಳು ಮತ್ತು ಹಾಡುಗಳು.', tag:'ರಾಯಲ್ಟಿ-ಮುಕ್ತ' },
+        deck:{ t:'ವೃತ್ತಿಪರ ಪ್ರಸ್ತುತಿಗಳು', d:'ನಿಮ್ಮ ಕಥೆಯನ್ನು ಎದ್ದು ಕಾಣಿಸುವ ಹೂಡಿಕೆದಾರ ದರ್ಜೆಯ ಡೆಕ್‌ಗಳು.', tag:'ಪಿಚ್ ಸಿದ್ಧ' } },
+      why:{ kicker:'ನಮ್ಮನ್ನು ಏಕೆ', title:'ವಿನ್ಯಾಸದಲ್ಲಿಯೇ ಭಿನ್ನ' },
+      work:{ kicker:'ನಮ್ಮ ಕೆಲಸ', title:'ನಾವು ರಚಿಸಿದ ಮಾದರಿ ಕೆಲಸ', sub:'AI ಯಿಂದ ತಲುಪಿಸಿದ ಪೋಸ್ಟರ್, ಬ್ರ್ಯಾಂಡ್ ಶೀಟ್ ಮತ್ತು ಪ್ರಚಾರ ಕ್ರಿಯೇಟಿವ್‌ಗಳ ಒಂದು ನೋಟ.', cta:'ಇಂತಹ ಕೆಲಸ ಬೇಕೇ? ಉಲ್ಲೇಖ ಪಡೆಯಿರಿ', reelLabel:'ವೈಶಿಷ್ಟ್ಯ ರೀಲ್',
+        items:['ರೆಸಾರ್ಟ್ ಪೋಸ್ಟರ್','ಜ್ಯುವೆಲರಿ ಬ್ರ್ಯಾಂಡ್ ಫ್ಲೈಯರ್','ಕುಕೀ ಬ್ರ್ಯಾಂಡ್ ಶೀಟ್','ರೆಸಾರ್ಟ್ ಪ್ರಚಾರ ಅಭಿಯಾನ'] },
+      feat:{
+        same:{ t:'ಅದೇ ದಿನ ತಲುಪಿಕೆ', d:'ಬಹುತೇಕ ಯೋಜನೆಗಳು 24 ಗಂಟೆಗಳಲ್ಲಿ ತಲುಪುತ್ತವೆ.' },
+        ai:{ t:'AI-ಚಾಲಿತ ಕೆಲಸ', d:'AI ಪ್ರತಿ ಹಂತವನ್ನು ವೇಗಗೊಳಿಸುತ್ತದೆ — ಕಡಿಮೆಯಲ್ಲಿ ಹೆಚ್ಚು.' },
+        price:{ t:'ಕೈಗೆಟುಕುವ ಬೆಲೆ', d:'ಪಾರದರ್ಶಕ ದರದಲ್ಲಿ ಪ್ರೀಮಿಯಂ ಗುಣಮಟ್ಟ.' },
+        biz:{ t:'ವ್ಯವಹಾರ ಕೇಂದ್ರಿತ', d:'ಪ್ರತಿ ಫಲಿತಾಂಶವೂ ನಿಜವಾದ ಬೆಳವಣಿಗೆಗಾಗಿ.' },
+        creative:{ t:'ಸೃಜನಶೀಲ ಶ್ರೇಷ್ಠತೆ', d:'ಮಾನವ ಸೃಜನಶೀಲ ನಿರ್ದೇಶನ ಎಲ್ಲವನ್ನೂ ಪರಿಷ್ಕರಿಸುತ್ತದೆ.' },
+        support:{ t:'ತ್ವರಿತ ಬೆಂಬಲ', d:'ನಿಮಗೆ ಬೇಕಾದಾಗ ತ್ವರಿತ ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು ಪರಿಷ್ಕರಣೆ.' } },
+      pricing:{ kicker:'ಬೆಲೆ', title:'ಸರಳ, ಪಾರದರ್ಶಕ ಯೋಜನೆಗಳು', sub:'ಆರಂಭ ಬಿಂದು ಆರಿಸಿ — ಅಥವಾ ಕೆಳಗೆ ಕಸ್ಟಮ್ ಉಲ್ಲೇಖ ರಚಿಸಿ.', popular:'ಜನಪ್ರಿಯ', cta:'ಡೆಮೋ ಬುಕ್' },
+      plans:{
+        starter:{ name:'ಸ್ಟಾರ್ಟರ್', price:'₹2,999', unit:'/ಯೋಜನೆ', desc:'ಒಂದೇ ಫಲಿತಾಂಶ ಅಥವಾ ತ್ವರಿತ ಬ್ರ್ಯಾಂಡ್ ಬೂಸ್ಟ್‌ಗೆ ಸೂಕ್ತ.', f:['ನಿಮ್ಮ ಆಯ್ಕೆಯ 1 ಸೇವೆ','AI ಡ್ರಾಫ್ಟ್ + 1 ಪರಿಷ್ಕರಣೆ','ಅದೇ ದಿನ ತಲುಪಿಕೆ','ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಬೆಂಬಲ'] },
+        pro:{ name:'ಪ್ರೊಫೆಷನಲ್', price:'₹9,999', unit:'/ತಿಂಗಳು', desc:'ನಿರಂತರ ಕ್ರಿಯೇಟಿವ್ ಅಗತ್ಯವಿರುವ ವ್ಯವಹಾರಗಳಿಗೆ.', f:['ತಿಂಗಳಿಗೆ 12 ಫಲಿತಾಂಶಗಳು','ಪೋಸ್ಟರ್, ರೀಲ್ ಮತ್ತು ಜಾಹೀರಾತು','ಆದ್ಯತೆಯ ತಲುಪಿಕೆ','ಮೀಸಲಾದ ಕ್ರಿಯೇಟಿವ್ ಮ್ಯಾನೇಜರ್','ತಲಾ 2 ಉಚಿತ ಪರಿಷ್ಕರಣೆ'] },
+        ent:{ name:'ಎಂಟರ್‌ಪ್ರೈಸ್', price:'ಕಸ್ಟಮ್', unit:'', desc:'ನಿಮ್ಮ ಪ್ರಮಾಣಕ್ಕೆ ತಕ್ಕಂತೆ ಪೂರ್ಣ ಪಾಲುದಾರಿಕೆ.', f:['ಅಪರಿಮಿತ ಫಲಿತಾಂಶಗಳು','ವೆಬ್‌ಸೈಟ್ + AI ಹಾಡು + ಡೆಕ್','ಆದ್ಯತೆಯ ಸರತಿ','ಕಾರ್ಯತಂತ್ರ ಸಲಹೆ','24/7 ಪ್ರೀಮಿಯಂ ಬೆಂಬಲ'] } },
+      calc:{ kicker:'ತಕ್ಷಣ ಉಲ್ಲೇಖ', title:'ಉಲ್ಲೇಖ ಕ್ಯಾಲ್ಕುಲೇಟರ್', sub:'ಸೇವೆ ಮತ್ತು ಪ್ರಮಾಣ ಆರಿಸಿ — ಸೆಕೆಂಡುಗಳಲ್ಲಿ ವೃತ್ತಿಪರ ಉಲ್ಲೇಖ.',
+        each:'ಪ್ರತಿ', gstLabel:'GST ಸೇರಿಸಿ (18%)', quoteTitle:'ಉಲ್ಲೇಖ', subtotal:'ಉಪಮೊತ್ತ', gst:'GST (18%)', total:'ಒಟ್ಟು', download:'PDF ಡೌನ್‌ಲೋಡ್', print:'ಮುದ್ರಿಸಿ', emptyMsg:'ಉಲ್ಲೇಖ ರಚಿಸಲು ಸೇವೆ ಸೇರಿಸಿ' },
+      team:{ kicker:'ತಂಡ', title:'ನಮ್ಮ ತಂಡ' },
+      members:{
+        ceo:{ role:'CEO', bio:'ದೃಷ್ಟಿ, ಪಾಲುದಾರಿಕೆ ಮತ್ತು ಕ್ರಿಯೇಟಿವ್ ನಿರ್ದೇಶನ ಮುನ್ನಡೆಸುತ್ತಾರೆ.' },
+        cfo:{ role:'CFO', bio:'ಹಣಕಾಸು ಮತ್ತು ಪಾರದರ್ಶಕ ಬೆಲೆ ನಿರ್ವಹಿಸುತ್ತಾರೆ.' },
+        coo:{ role:'COO', bio:'ಕಾರ್ಯಾಚರಣೆ ಮತ್ತು ಅದೇ ದಿನದ ತಲುಪಿಕೆ ನಿರ್ವಹಿಸುತ್ತಾರೆ.' },
+        cto:{ role:'CTO', bio:'AI ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ನಿರ್ಮಾಣದ ಹಿಂದಿನ ವಾಸ್ತುಶಿಲ್ಪಿ.' } },
+      test:{ kicker:'ಅಭಿಪ್ರಾಯಗಳು', title:'ವ್ಯವಹಾರಗಳ ಮೆಚ್ಚುಗೆ' },
+      reviews:[
+        { q:'ಕೂರ್ಗ್ ಮೈಂಡ್ಸ್ ನಮ್ಮ ಪೂರ್ಣ ವೆಬ್‌ಸೈಟ್ ಮತ್ತು ಪೋಸ್ಟರ್‌ಗಳನ್ನು ಒಂದೇ ದಿನದಲ್ಲಿ ತಲುಪಿಸಿತು. ಗುಣಮಟ್ಟ ನಿಜಕ್ಕೂ ಪ್ರೀಮಿಯಂ.', name:'ಗ್ರಾಹಕ ಹೆಸರು', role:'ಸಂಸ್ಥಾಪಕ, ರಿಟೇಲ್', initial:'R' },
+        { q:'ಅವರು ಮಾಡಿದ ರೀಲ್‌ಗಳು ಎರಡು ವಾರಗಳಲ್ಲಿ ನಮ್ಮ ತೊಡಗಿಸಿಕೊಳ್ಳುವಿಕೆಯನ್ನು ಮೂರು ಪಟ್ಟು ಹೆಚ್ಚಿಸಿತು.', name:'ಗ್ರಾಹಕ ಹೆಸರು', role:'ಮಾರ್ಕೆಟಿಂಗ್ ಲೀಡ್', initial:'M' },
+        { q:'ಉಲ್ಲೇಖದಿಂದ ತಲುಪಿಕೆವರೆಗೆ ಎಲ್ಲವೂ ಪಾರದರ್ಶಕ ಮತ್ತು ವೇಗ. ನಮ್ಮ ಪಿಚ್ ಡೆಕ್ ಯಶಸ್ವಿಯಾಯಿತು.', name:'ಗ್ರಾಹಕ ಹೆಸರು', role:'ಸಹ-ಸಂಸ್ಥಾಪಕ, SaaS', initial:'S' } ],
+      faq:{ kicker:'ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು', title:'ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರ' },
+      faqs:[
+        { q:'ಎಷ್ಟು ಬೇಗ ತಲುಪಿಸುತ್ತೀರಿ?', a:'ಬಹುತೇಕ ಪೋಸ್ಟರ್, ರೀಲ್, ಜಾಹೀರಾತು ಮತ್ತು ಡೆಕ್‌ಗಳು ಅದೇ ದಿನದಲ್ಲಿ ತಲುಪುತ್ತವೆ. ದೊಡ್ಡ ಯೋಜನೆಗಳಿಗೆ ಸ್ಪಷ್ಟ ವೇಗದ ಸಮಯಸೂಚಿ.' },
+        { q:'AI ಕೆಲಸ ಹೇಗೆ ನಡೆಯುತ್ತದೆ?', a:'ನಾವು AI ಯಿಂದ ವೇಗಗೊಳಿಸಿ ನಂತರ ಮಾನವ ಕ್ರಿಯೇಟಿವ್ ಲೀಡ್ ಪ್ರತಿ ಫಲಿತಾಂಶವನ್ನು ಪರಿಷ್ಕರಿಸುತ್ತಾರೆ.' },
+        { q:'ಬೆಲೆ ನಿಜಕ್ಕೂ ಪಾರದರ್ಶಕವೇ?', a:'ಹೌದು. ಮೇಲಿನ ಕ್ಯಾಲ್ಕುಲೇಟರ್‌ನಿಂದ ತಕ್ಷಣದ ಉಲ್ಲೇಖ ರಚಿಸಿ PDF ಆಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ. ಯಾವುದೇ ಗುಪ್ತ ಶುಲ್ಕವಿಲ್ಲ.' },
+        { q:'ಪರಿಷ್ಕರಣೆ ನೀಡುತ್ತೀರಾ?', a:'ಪ್ರತಿ ಯೋಜನೆಯೂ ಪರಿಷ್ಕರಣೆ ಒಳಗೊಂಡಿದೆ, ಇದನ್ನು ಆರಂಭದ ಮೊದಲೇ ಒಪ್ಪಲಾಗುತ್ತದೆ.' },
+        { q:'ನನ್ನ ಬ್ರ್ಯಾಂಡ್‌ನೊಂದಿಗೆ ಕೆಲಸ ಮಾಡಬಹುದೇ?', a:'ಖಂಡಿತ. ನಿಮ್ಮ ಬ್ರ್ಯಾಂಡ್ ಮಾರ್ಗಸೂಚಿ ಹಂಚಿಕೊಳ್ಳಿ, ನಾವು ಎಲ್ಲವನ್ನೂ ಹೊಂದಿಸುತ್ತೇವೆ.' },
+        { q:'ಹೇಗೆ ಆರಂಭಿಸುವುದು?', a:'ಕ್ಯಾಲ್ಕುಲೇಟರ್‌ನಲ್ಲಿ ಉಲ್ಲೇಖ ರಚಿಸಿ ಅಥವಾ ಕೆಳಗಿನ ಫಾರ್ಮ್ ಬಳಸಿ — ನಾವು ಬೇಗ ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತೇವೆ.' } ],
+      contact:{ kicker:'ಸಂಪರ್ಕಿಸಿ', title:'ಏನಾದರೂ ನಿರ್ಮಿಸೋಣ', phone:'ಫೋನ್', address:'ವಿಳಾಸ', email:'ಇಮೇಲ್', mapPlaceholder:'Google Maps — ಇಲ್ಲಿ ಎಂಬೆಡ್', formTitle:'ನಮಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ', name:'ಹೆಸರು', namePh:'ನಿಮ್ಮ ಹೆಸರು', emailLabel:'ಇಮೇಲ್', message:'ಸಂದೇಶ', messagePh:'ನಿಮ್ಮ ಯೋಜನೆಯ ಬಗ್ಗೆ ತಿಳಿಸಿ…', send:'ಸಂದೇಶ ಕಳುಹಿಸಿ', thanks:'ಧನ್ಯವಾದಗಳು! ನಾವು ಶೀಘ್ರ ಸಂಪರ್ಕಿಸುತ್ತೇವೆ.' },
+      footer:{ blurb:'ವ್ಯವಹಾರಗಳ ಬೆಳವಣಿಗೆಗೆ ಸಹಾಯ ಮಾಡುವ AI-ಚಾಲಿತ ಕ್ರಿಯೇಟಿವ್ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಸ್ಟುಡಿಯೋ.', linksTitle:'ಅನ್ವೇಷಿಸಿ', reachTitle:'ಸಂಪರ್ಕ', rights:'ಎಲ್ಲ ಹಕ್ಕುಗಳು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.', made:'AI ಯಿಂದ · ಕೊಡಗು, ಭಾರತ', supported:'ಬೆಂಬಲಿತ' },
+    },
+  };
+
+  componentDidMount(){
+    this._renderIcons();
+    this._initParticles();
+    this._initReveal();
+    this._initCounters();
+    this._initTilt();
+    this._initVideo();
+  }
+
+  _initVideo(){
+    const v=document.querySelector('[data-promo-video]'); if(!v) return;
+    v.controls=true; v.loop=true; v.playsInline=true;
+    const KEY='cm_promo_video_time';
+    try{ const saved=parseFloat(localStorage.getItem(KEY)); if(!isNaN(saved)&&saved>0){ v.addEventListener('loadedmetadata',()=>{ if(saved<v.duration) v.currentTime=saved; },{once:true}); } }catch(e){}
+    v.addEventListener('timeupdate',()=>{ try{ localStorage.setItem(KEY, String(v.currentTime)); }catch(e){} });
+  }
+  componentDidUpdate(){ this._renderIcons(); }
+  componentWillUnmount(){ if(this._raf) cancelAnimationFrame(this._raf); if(this._io) this._io.disconnect(); if(this._cio) this._cio.disconnect(); window.removeEventListener('resize', this._onResize); }
+
+  _renderIcons(){
+    document.querySelectorAll('[data-icon]').forEach(el=>{
+      const k = el.getAttribute('data-icon');
+      if(this.ICONS[k] && el.innerHTML.trim()==='') el.innerHTML = this.ICONS[k];
+    });
+  }
+
+  _initParticles(){
+    if(this.props.showParticles===false) return;
+    const cv = document.querySelector('[data-particles]'); if(!cv) return;
+    const ctx = cv.getContext('2d'); let w,h,dots;
+    const resize=()=>{ w=cv.width=cv.offsetWidth; h=cv.height=cv.offsetHeight;
+      const n=Math.min(70,Math.floor(w*h/22000));
+      dots=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*1.6+.5})); };
+    this._onResize=resize; resize(); window.addEventListener('resize',resize);
+    const loop=()=>{ ctx.clearRect(0,0,w,h);
+      for(let i=0;i<dots.length;i++){ const d=dots[i]; d.x+=d.vx; d.y+=d.vy;
+        if(d.x<0||d.x>w)d.vx*=-1; if(d.y<0||d.y>h)d.vy*=-1;
+        ctx.beginPath(); ctx.arc(d.x,d.y,d.r,0,7); ctx.fillStyle='rgba(56,189,248,.55)'; ctx.fill();
+        for(let j=i+1;j<dots.length;j++){ const e=dots[j],dx=d.x-e.x,dy=d.y-e.y,dist=Math.hypot(dx,dy);
+          if(dist<118){ ctx.beginPath(); ctx.moveTo(d.x,d.y); ctx.lineTo(e.x,e.y);
+            ctx.strokeStyle='rgba(56,189,248,'+(.14*(1-dist/118))+')'; ctx.lineWidth=.7; ctx.stroke(); } } }
+      this._raf=requestAnimationFrame(loop); };
+    loop();
+  }
+
+  _initReveal(){
+    const els=[...document.querySelectorAll('[data-reveal]')];
+    els.forEach(el=>{ el.style.opacity='0'; el.style.transform='translateY(26px)'; el.style.transition='opacity .7s cubic-bezier(.2,.8,.2,1), transform .7s cubic-bezier(.2,.8,.2,1)'; });
+    this._io=new IntersectionObserver((ents)=>{ ents.forEach((e,i)=>{ if(e.isIntersecting){ const el=e.target;
+      setTimeout(()=>{ el.style.opacity='1'; el.style.transform='none'; }, (i%4)*70);
+      this._io.unobserve(el); } }); },{threshold:.12});
+    els.forEach(el=>this._io.observe(el));
+  }
+
+  _initCounters(){
+    const els=[...document.querySelectorAll('[data-count]')];
+    this._cio=new IntersectionObserver((ents)=>{ ents.forEach(e=>{ if(e.isIntersecting){ const el=e.target;
+      const target=+el.getAttribute('data-count'); const suf=el.getAttribute('data-suffix')||'';
+      const start=performance.now(), dur=1500;
+      const step=(now)=>{ const p=Math.min(1,(now-start)/dur); const ease=1-Math.pow(1-p,3);
+        el.textContent=Math.round(target*ease)+suf; if(p<1)requestAnimationFrame(step); };
+      requestAnimationFrame(step); this._cio.unobserve(el); } }); },{threshold:.5});
+    els.forEach(el=>this._cio.observe(el));
+  }
+
+  _initTilt(){
+    document.querySelectorAll('[data-tilt]').forEach(el=>{
+      el.addEventListener('mousemove',ev=>{ const r=el.getBoundingClientRect();
+        const px=(ev.clientX-r.left)/r.width-.5, py=(ev.clientY-r.top)/r.height-.5;
+        el.style.transform=`perspective(800px) rotateX(${-py*7}deg) rotateY(${px*7}deg) translateY(-6px)`;
+        el.style.boxShadow='0 20px 50px rgba(56,189,248,.18)'; el.style.borderColor='rgba(56,189,248,.45)'; });
+      el.addEventListener('mouseleave',()=>{ el.style.transform='none'; el.style.boxShadow='none'; el.style.borderColor=''; });
+    });
+  }
+
+  navHover=(e)=>{ e.target.style.background='rgba(56,189,248,.1)'; e.target.style.color='#e7f0fb'; };
+  navOut=(e)=>{ e.target.style.background='none'; e.target.style.color='rgba(231,240,251,.78)'; };
+  workEnter=(e)=>{ const a=e.currentTarget; a.style.transform='translateY(-5px)'; a.style.boxShadow='0 18px 44px rgba(56,189,248,.22)'; a.style.borderColor='rgba(56,189,248,.5)'; const o=a.querySelector('[data-work-overlay]'); if(o)o.style.opacity='1'; };
+  workLeave=(e)=>{ const a=e.currentTarget; a.style.transform='none'; a.style.boxShadow='none'; a.style.borderColor='rgba(56,189,248,.18)'; const o=a.querySelector('[data-work-overlay]'); if(o)o.style.opacity='0'; };
+
+  fmt(n){ return '₹'+Number(n).toLocaleString('en-IN'); }
+
+  _quote(){
+    const q=this.state.quantities; let sub=0; const sel=[];
+    this.SERVICES.forEach(s=>{ const qty=q[s.id]||0; if(qty>0){ const line=qty*s.price; sub+=line; sel.push({id:s.id,qty,line}); } });
+    return { sub, total:sub, sel };
+  }
+
+  _buildDoc(){
+    const t=this.TR[this.state.lang]; const q=this._quote();
+    const { jsPDF }=window.jspdf; const doc=new jsPDF({unit:'pt',format:'a4'});
+    const W=doc.internal.pageSize.getWidth(); let y=56;
+    doc.setFillColor(4,6,12); doc.rect(0,0,W,110,'F');
+    doc.setTextColor(56,189,248); doc.setFont('helvetica','bold'); doc.setFontSize(22); doc.text('Coorg Minds',40,56);
+    doc.setTextColor(150,170,190); doc.setFont('helvetica','normal'); doc.setFontSize(9);
+    doc.text('AI · CREATIVE · TECH  |  Virajpet, Kodagu, Karnataka  |  +91 94838 15172',40,74);
+    doc.setTextColor(231,240,251); doc.setFontSize(13); doc.text('QUOTATION',W-40,56,{align:'right'});
+    doc.setFontSize(8); doc.setTextColor(150,170,190);
+    const qno='CM-'+Date.now().toString().slice(-6);
+    doc.text(qno,W-40,72,{align:'right'}); doc.text(new Date().toLocaleDateString('en-IN'),W-40,84,{align:'right'});
+    y=150;
+    doc.setTextColor(20,30,45); doc.setFont('helvetica','bold'); doc.setFontSize(10);
+    doc.text('Service',40,y); doc.text('Qty',W-220,y,{align:'right'}); doc.text('Rate',W-130,y,{align:'right'}); doc.text('Amount',W-40,y,{align:'right'});
+    doc.setDrawColor(56,189,248); doc.setLineWidth(1); doc.line(40,y+8,W-40,y+8); y+=30;
+    doc.setFont('helvetica','normal'); doc.setFontSize(10); doc.setTextColor(40,50,65);
+    q.sel.forEach(it=>{ const sv=this.SERVICES.find(s=>s.id===it.id); const name=t.svc[sv.id].t;
+      doc.text(name,40,y); doc.text(String(it.qty),W-220,y,{align:'right'});
+      doc.text(this.fmt(sv.price).replace('₹','Rs '),W-130,y,{align:'right'});
+      doc.text(this.fmt(it.line).replace('₹','Rs '),W-40,y,{align:'right'}); y+=24; });
+    y+=6; doc.setDrawColor(210,220,230); doc.line(W-260,y,W-40,y); y+=22;
+    doc.setFontSize(10); doc.setTextColor(80,90,105);
+    doc.text('Subtotal',W-200,y); doc.text(this.fmt(q.sub).replace('₹','Rs '),W-40,y,{align:'right'}); y+=22;
+    doc.setFont('helvetica','bold'); doc.setFontSize(13); doc.setTextColor(20,30,45);
+    doc.text('Total',W-200,y+4); doc.setTextColor(20,120,200); doc.text(this.fmt(q.total).replace('₹','Rs '),W-40,y+4,{align:'right'});
+    doc.setFont('helvetica','normal'); doc.setFontSize(8.5); doc.setTextColor(150,160,175);
+    doc.text('This is an estimated quotation. Same-day delivery applies wherever possible. Thank you for choosing Coorg Minds.',40,y+50,{maxWidth:W-80});
+    return { doc, qno };
+  }
+
+  downloadQuote=()=>{ if(!window.jspdf){alert('PDF library still loading, please retry in a moment.');return;} const {doc,qno}=this._buildDoc(); doc.save(qno+'.pdf'); };
+  printQuote=()=>{ if(!window.jspdf){alert('PDF library still loading, please retry in a moment.');return;} const {doc}=this._buildDoc(); doc.autoPrint(); window.open(doc.output('bloburl'),'_blank'); };
+
+  setLang=(l)=>{ this.setState({lang:l}); };
+  toggleNav=()=>this.setState(s=>({navOpen:!s.navOpen}));
+  closeNav=()=>this.setState({navOpen:false});
+  inc=(id)=>this.setState(s=>({quantities:{...s.quantities,[id]:(s.quantities[id]||0)+1}}));
+  dec=(id)=>this.setState(s=>({quantities:{...s.quantities,[id]:Math.max(0,(s.quantities[id]||0)-1)}}));
+  toggleFaq=(i)=>this.setState(s=>({openFaq:s.openFaq===i?-1:i}));
+
+  renderVals(){
+    const t=this.TR[this.state.lang];
+    const lang=this.state.lang;
+    const q=this._quote();
+
+    const services=this.SERVICES.map(s=>({ icon:s.icon, title:t.svc[s.id].t, desc:t.svc[s.id].d, tag:'→ '+t.svc[s.id].tag }));
+
+    const fIcons={same:'bolt',ai:'cpu',price:'tag',biz:'target',creative:'spark',support:'chat'};
+    const features=['same','ai','price','biz','creative','support'].map(k=>({ icon:fIcons[k], title:t.feat[k].t, desc:t.feat[k].d }));
+
+    const plans=[
+      { key:'starter', featured:false, bg:'linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015))', border:'1px solid rgba(56,189,248,.15)', shadow:'none', btnStyle:'color:#e7f0fb;border:1px solid rgba(56,189,248,.35);background:rgba(255,255,255,.04)' },
+      { key:'pro', featured:true, bg:'linear-gradient(160deg,rgba(56,189,248,.14),rgba(124,58,237,.08))', border:'1px solid rgba(56,189,248,.5)', shadow:'0 0 50px rgba(56,189,248,.22)', btnStyle:'color:#04060c;background:linear-gradient(90deg,#38bdf8,#22d3ee);box-shadow:0 0 22px rgba(56,189,248,.45)' },
+      { key:'ent', featured:false, bg:'linear-gradient(160deg,rgba(124,58,237,.1),rgba(255,255,255,.015))', border:'1px solid rgba(124,58,237,.28)', shadow:'none', btnStyle:'color:#e7f0fb;border:1px solid rgba(124,58,237,.45);background:rgba(124,58,237,.12)' },
+    ].map(p=>{ const d=t.plans[p.key]; return {...p, name:d.name, price:d.price, unit:d.unit, desc:d.desc, features:d.f}; });
+
+    const team=[
+      { key:'ceo', name:'Roshini Yeshwanth', slotId:'team-ceo', src:(window.__resources&&window.__resources.teamRoshini)||'assets/team-roshini.png' },
+      { key:'cfo', name:'Inayah Kashimji', slotId:'team-cfo', src:(window.__resources&&window.__resources.teamInayah)||'assets/team-inayah.png' },
+      { key:'coo', name:'Shourya Chinnappa', slotId:'team-coo', src:(window.__resources&&window.__resources.teamShourya)||'assets/team-shourya.png' },
+      { key:'cto', name:'Dhanush Bopaiah', slotId:'team-cto', src:(window.__resources&&window.__resources.teamDhanush)||'assets/team-dhanush.png' },
+    ].map(m=>({...m, role:t.members[m.key].role, bio:t.members[m.key].bio}));
+
+    const testimonials=t.reviews;
+
+    const R=window.__resources||{};
+    const works=[R.work1||'assets/work-1.jpeg',R.work2||'assets/work-2.jpeg',R.work3||'assets/work-3.jpeg',R.work4||'assets/work-4.jpeg'].map((src,i)=>({ src, label:t.work.items[i] }));
+
+    const faqs=t.faqs.map((f,i)=>({ q:f.q, a:f.a, open:this.state.openFaq===i, iconRot:this.state.openFaq===i?'rotate(45deg)':'rotate(0deg)', toggle:()=>this.toggleFaq(i) }));
+
+    const items=this.SERVICES.map(s=>{ const qty=this.state.quantities[s.id]||0; const active=qty>0;
+      return { id:s.id, icon:s.icon, name:t.svc[s.id].t, priceText:this.fmt(s.price), qty,
+        rowBg: active?'rgba(56,189,248,.08)':'rgba(255,255,255,.02)',
+        borderColor: active?'rgba(56,189,248,.4)':'rgba(56,189,248,.1)',
+        inc:()=>this.inc(s.id), dec:()=>this.dec(s.id) }; });
+
+    const selected=q.sel.map(it=>{ const sv=this.SERVICES.find(s=>s.id===it.id);
+      return { name:t.svc[it.id].t, qty:it.qty, lineText:this.fmt(it.line) }; });
+
+    const calc={ items, selected, hasSelection:q.sel.length>0, empty:q.sel.length===0,
+      totalText:this.fmt(q.total),
+      quoteNo:'CM-2026', dateStr:new Date().toLocaleDateString('en-IN'),
+      download:this.downloadQuote, print:this.printQuote };
+
+    const onSel='color:#e7f0fb;background:rgba(56,189,248,.18)';
+    const offSel='color:rgba(231,240,251,.7);background:none';
+
+    return {
+      t, lang, navOpen:this.state.navOpen,
+      services, features, plans, team, testimonials, faqs, calc, works,
+      setEn:()=>this.setLang('en'), setKn:()=>this.setLang('kn'),
+      enBtnStyle:'padding:6px 12px;border:none;cursor:pointer;'+(lang==='en'?onSel:offSel),
+      knBtnStyle:'padding:6px 12px;border:none;cursor:pointer;'+(lang==='kn'?onSel:offSel),
+      toggleNav:this.toggleNav, closeNav:this.closeNav,
+      navHover:this.navHover, navOut:this.navOut,
+      workEnter:this.workEnter, workLeave:this.workLeave,
+    };
+  }
+}
+</script>
+
+
+</body></html>
