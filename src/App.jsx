@@ -1,8 +1,20 @@
+// Landing page: the imported "Coorg Minds" design.
+// The design is a self-contained Claude Design bundle (its own runtime, jsPDF
+// quote calculator, bilingual EN/KN content, particle/animation effects) served
+// as a static page from /public/coorg-minds.html, mounted full-viewport here.
 function App() {
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-slate-900 to-slate-700 text-white">
-      <h1 className="text-5xl font-bold tracking-tight">Welcome to Coorgminds</h1>
-    </div>
+    <iframe
+      src="/coorg-minds.html"
+      title="Coorg Minds — Transform your business with AI"
+      style={{
+        position: 'fixed',
+        inset: 0,
+        width: '100%',
+        height: '100%',
+        border: 'none',
+      }}
+    />
   )
 }
 
